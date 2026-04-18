@@ -1,0 +1,1 @@
+export { gaitInsightsService } from "./GaitInsightsService";

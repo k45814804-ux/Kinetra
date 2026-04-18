@@ -1,0 +1,1 @@
+export { PatientChatPage } from "./pages/PatientChatPage";

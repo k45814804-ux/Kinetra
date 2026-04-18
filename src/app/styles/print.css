@@ -1,0 +1,146 @@
+/* ===============================
+   PRINT STYLES - KINETRA (FINAL)
+================================ */
+
+@media print {
+
+  /* ===== PAGE SETUP ===== */
+  @page {
+    size: A4;
+    margin: 18mm 14mm;
+  }
+
+  html, body {
+    background: #ffffff !important;
+    font-family: "Inter", Arial, sans-serif;
+    font-size: 12px;
+    line-height: 1.5;
+    color: #1a1a1a;
+  }
+
+  /* ===== HIDE UI ===== */
+  .no-print,
+  nav,
+  aside,
+  button,
+  .sidebar,
+  .topbar {
+    display: none !important;
+  }
+
+  /* ===== LAYOUT ===== */
+  .printable-report-shell {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .printable-area {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  /* ===== CARD STYLE ===== */
+  .card-premium,
+  .card {
+    box-shadow: none !important;
+    border: 1px solid #dbe5f0 !important;
+    border-radius: 10px;
+    padding: 16px !important;
+    break-inside: avoid;
+  }
+
+  /* ===== SECTIONS ===== */
+  .section-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 4px;
+  }
+
+  /* ===== GRID ===== */
+  .grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+  }
+
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+
+  /* ===== METRICS ===== */
+  .metric-tile {
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 10px;
+    background: #fafafa;
+    break-inside: avoid;
+  }
+
+  /* ===== LIST ITEMS ===== */
+  .list-row {
+    border: 1px solid #e5e7eb;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    break-inside: avoid;
+  }
+
+  /* ===== TEXT ===== */
+  h1 {
+    font-size: 22px;
+    margin-bottom: 4px;
+  }
+
+  h2 {
+    font-size: 16px;
+    margin-bottom: 6px;
+  }
+
+  h3 {
+    font-size: 14px;
+  }
+
+  .muted {
+    color: #6b7280 !important;
+  }
+
+  strong {
+    color: #111827;
+  }
+
+  /* ===== BADGES ===== */
+  .badge {
+    display: inline-block;
+    padding: 3px 8px;
+    font-size: 10px;
+    border-radius: 6px;
+    background: #e6f4ea;
+    color: #166534;
+    font-weight: 600;
+  }
+
+  /* ===== PAGE BREAK CONTROL ===== */
+  .stack,
+  .metric-tile,
+  .list-row,
+  .card,
+  .card-premium {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  /* ===== FORCE NEW PAGE IF NEEDED ===== */
+  .page-break {
+    page-break-before: always;
+  }
+
+  /* ===== REMOVE EXTRA SPACING ===== */
+  * {
+    box-sizing: border-box;
+  }
+
+}

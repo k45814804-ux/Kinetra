@@ -1,0 +1,1 @@
+export * from "@/features/doctor/patients/pages/DoctorPatientsPage";

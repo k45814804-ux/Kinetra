@@ -1,0 +1,1 @@
+export { DoctorPatientAnalysisPage } from "./pages/DoctorPatientAnalysisPage";

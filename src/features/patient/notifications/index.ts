@@ -1,0 +1,1 @@
+export { PatientNotificationsPage } from "./pages/PatientNotificationsPage";

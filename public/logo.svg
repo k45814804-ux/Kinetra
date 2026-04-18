@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 40">
+  <rect width="40" height="40" rx="8" fill="#111827"/>
+  <path d="M12 30V10h5v8l8-8h7l-9 9 10 11h-7l-8-9v9z" fill="#fff"/>
+  <text x="52" y="26" font-size="20" font-family="Arial, sans-serif" fill="#111827">Kinetra</text>
+</svg>
